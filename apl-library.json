@@ -1,0 +1,20 @@
+{
+  "name": "gpiod",
+  "package": "gpiod",
+  "version": "1.0.0",
+  "title": "مكتبة gpiod — مكتبة gpiod للغة APL للغة APL",
+  "description": "مكتبة gpiod للغة APL. كلمات عربية للغة APL تلف حزمة gpiod.",
+  "entry": "gpiod_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gpiod"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gpiod"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gpiod"
+}
